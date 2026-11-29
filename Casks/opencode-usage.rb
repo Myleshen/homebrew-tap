@@ -1,6 +1,6 @@
 cask "opencode-usage" do
-  version "1.0.32"
-  sha256 "68d704c390a37b895c0be51e12eb6b1236b335075ffeac0893cc1c15c2077f7f"
+  version "1.0.33"
+  sha256 "886d2fe2321edcc296dd62f3bf2364a8a0691adea2a3a60edba9781cc2527f63"
 
   # Pinned to the tagged asset so `brew upgrade` sees a newer version. Bump
   # version + sha256 here for each app release; :latest would not upgrade.
