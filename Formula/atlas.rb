@@ -1,8 +1,8 @@
 class Atlas < Formula
   desc "Index every Markdown and HTML artifact under your scanned roots"
   homepage "https://github.com/Myleshen/atlas"
-  url "https://github.com/Myleshen/atlas/releases/download/v1.10.0/atlas-1.10.0.tar.gz"
-  sha256 "bf24a77d829a5f002fc41fda695ea4b50d48d399be161284e1e24c4688dbf9c0"
+  url "https://github.com/Myleshen/atlas/releases/download/v1.11.0/atlas-1.11.0.tar.gz"
+  sha256 "22aeee1526aa7ea6fa8b62bdcccd2d57bf6c3b5d49ebded8ee6fe12ff9c23a08"
   license "MIT"
 
   depends_on "cmark-gfm"
