@@ -16,7 +16,7 @@ class Atlas < Formula
 
   def install
     if OS.linux?
-      inreplace "atlas", "#!/usr/bin/env python3", "#!#{formula_opt_bin("python@3.13")}/python3"
+      inreplace "atlas", "#!/usr/bin/env python3", "#!#{formula_opt_bin("python@3.13")}/python3.13"
     end
 
     bin.install "atlas"
