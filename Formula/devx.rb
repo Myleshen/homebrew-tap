@@ -7,11 +7,11 @@ class Devx < Formula
   # url/sha256 inside on_arm/on_intel, so pick the pair from the running CPU.
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Myleshen/workflow-organizer/releases/download/v0.2.0/devx-0.2.0-macos-arm64.tar.gz"
-      sha256 "5674274e1fb735c43962925a112847b830518df94961ab78333a87f3106288e7"
+      url "https://github.com/Myleshen/workflow-organizer/releases/download/v0.3.0/devx-0.3.0-macos-arm64.tar.gz"
+      sha256 "a0ad2c6acdb2e027530d54708a67640db8bf609348df60ef7e4108b6a02a5e06"
     else
-      url "https://github.com/Myleshen/workflow-organizer/releases/download/v0.2.0/devx-0.2.0-macos-x86_64.tar.gz"
-      sha256 "61c6e225c156d5b95346ecefb4de5f60ff5d19c90697756ec3754ba4709bde8a"
+      url "https://github.com/Myleshen/workflow-organizer/releases/download/v0.3.0/devx-0.3.0-macos-x86_64.tar.gz"
+      sha256 "19d90a6270820ee732bbb3dc50d0415d13b8b8e029179c81f724175a0327cfdb"
     end
   end
 
@@ -19,8 +19,8 @@ class Devx < Formula
   # The launch/workspace features (open, osascript) are macOS-only and do not
   # work on Linux, but the rest of the CLI does.
   if OS.linux?
-    url "https://github.com/Myleshen/workflow-organizer/archive/refs/tags/v0.2.0.tar.gz"
-    sha256 "2fdcb8d6a85772756015ce5e8c1cfad665631c0f3471d9e14fc659e88f3fd047"
+    url "https://github.com/Myleshen/workflow-organizer/archive/refs/tags/v0.3.0.tar.gz"
+    sha256 "1595ce6c975e3e79dcf220000a0bfb7cf6d3dbdced72c02c12eb072352df72a6"
   end
 
   on_linux do
