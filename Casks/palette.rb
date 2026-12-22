@@ -1,6 +1,6 @@
 cask "palette" do
-  version "2.25.0"
-  sha256 "66b409ff894478d11b9c894544027bf88c7ba0496ee89950635a08a885a1a286"
+  version "3.0.0"
+  sha256 "709668ab93af887d3d681f11b09a3c24c67569886bde2fc9de2704244afea440"
 
   url "https://github.com/Myleshen/palette/releases/download/v#{version}/Palette-#{version}.zip"
   name "Palette"
@@ -10,6 +10,8 @@ cask "palette" do
   depends_on macos: :sonoma
   depends_on formula: "fd"
   depends_on formula: "fzf"
+
+  conflicts_with cask: "palette@beta"
 
   app "Palette.app"
 
@@ -28,8 +30,6 @@ cask "palette" do
 
   # Everything Palette writes lives under these paths, so `brew uninstall --zap`
   # is a full reset. A plain uninstall leaves them, like any cask.
-  uninstall quit: "dev.myleshen.palette",
-            login_item: "Palette"
 
   zap trash: [
     "~/.config/palette",
