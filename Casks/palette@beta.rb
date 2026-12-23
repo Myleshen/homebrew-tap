@@ -1,6 +1,6 @@
 cask "palette@beta" do
-  version "3.2.0"
-  sha256 "65ce6d4ff3c4539ba6e75453432dcd8a8017e8dc29a26813fd212ac79867f682"
+  version "3.3.0-beta.1"
+  sha256 "d79de16ee620f1ca0a63f65944fe643d98e1502082f39116c235853c85b673f0"
 
   url "https://github.com/Myleshen/palette/releases/download/v#{version}/Palette-#{version}.zip"
   name "Palette Beta"
