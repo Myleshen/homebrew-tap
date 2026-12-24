@@ -1,6 +1,6 @@
 cask "palette" do
-  version "3.2.0"
-  sha256 "65ce6d4ff3c4539ba6e75453432dcd8a8017e8dc29a26813fd212ac79867f682"
+  version "3.3.0"
+  sha256 "9dc983a590b0228496a6e647520be2436ac6e64e3a658eade922c74049613ecb"
 
   url "https://github.com/Myleshen/palette/releases/download/v#{version}/Palette-#{version}.zip"
   name "Palette"
